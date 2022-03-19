@@ -3,8 +3,7 @@ Welcome to the evictions-study.github.io wiki!
 ## Area analysis template for researchers
 1. Keep all records on the protected UDP Data drive. Ask Tim Thomas for access  
 ***IMPORTANT: Do not upload data or names into the GitHub repository.***  
-If you have sensitive files, run the following code: 
-
+If you have sensitive files, run the following code:  
 ```bfg --delete-files YOUR-FILE-WITH-SENSITIVE-DATA```
 
 2. Develop code within the respective state's repository. 
